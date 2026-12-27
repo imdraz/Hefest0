@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hefest0</title>
+<link rel="icon" type="image/png" href="/assets/logo.png">
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+  <header id="app-header">
+    <div class="brand">
+      <img id="app-logo" src="/assets/logo.png" alt="Hefest0">
+      <div>
+        <h1 id="client-title">Hefest0</h1>
+        <div id="systems-line" class="muted"></div>
+      </div>
+    </div>
+    <div class="toolbar">
+      <button id="btn-scan" class="btn">Escanear</button>
+      <button id="btn-deps" class="btn">Chequear dependencias</button>
+      <button id="btn-edit" class="btn">Editar alcance</button>
+      <span class="report-links">
+        Informe:
+        <a id="link-report-md" href="#" target="_blank" rel="noopener">Markdown</a> ·
+        <a id="link-report-html" href="#" target="_blank" rel="noopener">HTML</a> ·
+        <a id="link-report-pdf" href="#" target="_blank" rel="noopener">PDF</a>
+      </span>
+      <button id="btn-reload" class="btn btn-ghost" title="Recargar desde el archivo">⟲</button>
+    </div>
+  </header>
+
+  <main>
+    <nav id="phase-list"></nav>
+    <section id="item-list"></section>
+  </main>
+
+  <div id="modal-overlay" class="hidden">
+    <div id="modal-box">
+      <button id="modal-close" class="btn btn-ghost modal-close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+
+  <script>window.HEFESTO_TOKEN = "__HEFESTO_TOKEN__";</script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
