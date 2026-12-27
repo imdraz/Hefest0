@@ -1,0 +1,10 @@
+# Binarios compilados (ancla al root para no ignorar cmd/hefesto/)
+*.exe
+/hefesto
+
+# Registros de trabajos reales: no deben versionarse (datos de clientes)
+engagement.json
+*.engagement.json
+informe.md
+*.informe.md
+
